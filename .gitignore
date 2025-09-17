@@ -1,0 +1,60 @@
+# ------------------
+# Python (Backend)
+# ------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Virtual env
+.venv/
+env/
+venv/
+.env
+
+# Uploads and indexes
+uploads/
+index/
+chroma_db/
+*.json
+
+# ------------------
+# Node / Next.js (Frontend)
+# ------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build output
+.next/
+out/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ------------------
+# OS & Editor files
+# ------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+src/__pycache__
+src/*.pyc
+src/.venv
+.venv
+.venv/
+__pycache__/
+*.pyc

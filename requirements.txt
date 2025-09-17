@@ -1,0 +1,134 @@
+# # # Core
+# # numpy>=1.26.4,<2.0
+# # pandas>=2.0.0
+# # tqdm>=4.66.0
+
+# # # PDF handling
+# # pdfplumber>=0.11.0
+# # PyPDF2>=3.0.0
+
+# # # Vector DB
+# # chromadb>=0.5.3
+
+# # # Web server
+# # fastapi>=0.110.0
+# # uvicorn>=0.29.0
+# # python-multipart>=0.0.9
+
+# # # Local models
+# # transformers>=4.42.0
+# # torch>=2.2.0
+
+# # # Embeddings (local)
+# # sentence-transformers
+
+# # # HF Hub + dotenv
+# # huggingface-hub>=0.24.0
+# # python-dotenv>=1.0.0
+
+
+# # Core
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+# python-multipart>=0.0.9
+# python-dotenv>=1.0.0
+# requests>=2.31.0
+
+# # LangChain + Vector DB
+# langchain>=0.2.0
+# langchain-community>=0.2.0
+# langchain-openai>=0.2.0
+# langchain-chroma>=0.1.0
+# chromadb>=0.5.3
+
+# # PDF handling
+# pypdf>=4.2.0
+# PyPDF2>=3.0.0
+
+# # OpenAI + Tokenizer
+# openai>=1.40.0
+# tiktoken>=0.7.0
+
+# # Utils
+# numpy>=1.26.4,<2.0
+
+# # Core
+# numpy>=1.26.4,<2.0
+# pandas>=2.0.0
+# tqdm>=4.66.0
+# requests>=2.31.0
+# python-dotenv>=1.0.0
+
+# # PDF & Docs
+# pdfplumber>=0.11.0
+# PyPDF2>=3.0.0
+# python-docx>=1.0.1
+# openpyxl>=3.1.2
+
+# # Vector DB
+# chromadb>=0.5.3
+
+# # Web Server
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+# python-multipart>=0.0.9
+
+# # AI/ML
+# transformers>=4.42.0
+# torch>=2.2.0
+# sentence-transformers>=3.0.0
+
+# # OpenAI API
+# openai>=1.40.0
+
+# certifi
+# pymongo
+# pytesseract
+# pillow
+# re
+# heapq
+
+# fastapi uvicorn[standard] python-dotenv requests
+# pymongo certifi
+# chromadb sentence-transformers
+# pdfplumber python-docx pandas
+# pytesseract pillow
+# python-multipart
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+requests
+
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+chromadb
+
+pypdf
+PyPDF2
+
+openai
+tiktoken
+
+# Pin to <2 to avoid binary incompatibilities with some deps
+numpy<2.0
+pandas
+tqdm
+
+pdfplumber
+python-docx
+openpyxl
+
+transformers
+torch
+sentence-transformers
+
+certifi
+pymongo
+
+pytesseract
+pillow
+ 
+ 
